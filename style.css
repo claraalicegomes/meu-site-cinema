@@ -1,0 +1,56 @@
+/* Estilo Personalizado */
+body {
+    background-color: #0d0d0d; /* Quase preto */
+    color: #e0e0e0; /* Cinza claro/Prata */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    padding: 30px;
+    border-bottom: 3px solid #4b0082; /* Roxo Indigo */
+}
+
+nav a {
+    color: #9370db; /* Roxo médio */
+    text-decoration: none;
+    margin: 0 15px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.vitrine {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border: 1px solid #4b0082;
+    border-radius: 15px;
+    padding: 15px;
+    width: 220px;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+/* Efeito quando passa o mouse */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(75, 0, 130, 0.5);
+    border-color: #9370db;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+h3 {
+    margin-top: 15px;
+    font-size: 1rem;
+}
